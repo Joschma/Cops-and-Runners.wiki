@@ -7,4 +7,5 @@ If you strugle setting up an arena folow these simple steps: https://youtu.be/GK
 If you still don't understand you can join my discord: https://discord.com/invite/wKsFBZspCw
 
 Rules:
+
 ![test](https://i.ibb.co/34CKnPy/Book-Rules.png)
